@@ -1,5 +1,5 @@
 file(GLOB_RECURSE SOURCES_LIST
-  "**.cpp"
+  "**.c"
 )
 
 file(GLOB_RECURSE HEADERS_LIST
